@@ -1,5 +1,6 @@
 <div align="center">
   <a href="media/studio-banner.png"><img src="media/studio-banner.png" alt="2193 Studio — Optimizer Series. Rust Preview; CS2, Dota 2, PUBG и GTA 5 Foundation." width="100%"></a>
+  <p><sub><a href="media/studio-banner-motion.svg">Motion preview · Анимированный баннер</a> &nbsp;·&nbsp; <a href="media/studio-banner.png">Static PNG</a></sub></p>
   <p><strong>Играй. Измеряй. Настраивай осознанно.</strong></p>
   <p><a href="https://studio-2193.nuttyzinnia128.chatgpt.site"><strong>Официальная витрина 2193 Studio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/perc0c3t2193-cloud/2193-studio/issues">Обратная связь · GitHub Issues</a></p>
   <p><sub>Independent Windows game-performance projects · Public showcase</sub></p>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="580" viewBox="0 0 760 580" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="title description">
+<title id="title">2193 Studio — Optimizer Series</title>
+<desc id="description">Five independent Windows game-performance projects. Rust Preview; CS2, Dota 2, PUBG and GTA 5 internal Foundation. Windows x64 CI verified. No public binaries.</desc>
+<style>
+/* Finite brand accent. Every heading and project status remains present. */
+@media (prefers-reduced-motion: no-preference) {
+  .motion-line {
+    transform-box: fill-box;
+    transform-origin: left center;
+    animation: studio-line 1.25s cubic-bezier(.22,.61,.36,1) .12s backwards;
+  }
+  .motion-mark {
+    animation: studio-mark 1.55s cubic-bezier(.22,.61,.36,1) .18s backwards;
+  }
+  .motion-divider {
+    animation: studio-divider .9s ease-out .48s backwards;
+  }
+}
+@keyframes studio-line { from { transform: scaleX(.24); opacity: .60; } to { transform: scaleX(1); opacity: 1; } }
+@keyframes studio-mark { 0% { opacity: .72; } 52% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes studio-divider { from { opacity: .30; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .motion-line, .motion-mark, .motion-divider { animation: none !important; transform: none !important; opacity: 1 !important; }
+}
+</style>
+<defs><linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111923"/><stop offset="1" stop-color="#141727"/></linearGradient><linearGradient id="accent"><stop stop-color="#86e4d3"/><stop offset="1" stop-color="#afa3ef"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#667b9a" stroke-opacity=".08"/></pattern></defs>
+<rect x="1" y="1" width="758" height="578" rx="22" fill="url(#background)" stroke="#37495e" stroke-width="2"/>
+<rect x="2" y="2" width="756" height="576" rx="21" fill="url(#grid)"/>
+<path class="motion-line" d="M24 3H216" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(30 28)"><rect width="66" height="66" rx="15" stroke="#77ead2" fill="#192b34" stroke-width="1.5"/><path class="motion-mark" d="M14 18h39L32 36h15L20 53l10-24H14z" fill="#86e4d3"/></g>
+<text x="114" y="53" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#9ee6d7" letter-spacing="2">INDEPENDENT ENGINEERING</text>
+<text x="114" y="79" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#aebed1" letter-spacing="1">PUBLIC SHOWCASE · 2193 SERIES</text>
+<text x="30" y="164" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="900" letter-spacing="-1.9" fill="#f3f6ff">2193 <tspan fill="#91dcd9">STUDIO</tspan></text>
+<text x="33" y="201" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#bacbe1">OPTIMIZER SERIES</text>
+<text x="34" y="232" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#aebed1">Five projects. One engineering standard.</text>
+<path class="motion-divider" d="M32 252H728" stroke="#3b4e60"/>
+<text x="34" y="280" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#aebed1">PROJECT INDEX / 01–05</text>
+<g transform="translate(32 296)"><rect width="696" height="42" rx="9" fill="#1a2431" stroke="#34465b"/><rect width="5" height="42" rx="2.5" fill="#F26853"/><text x="21" y="27" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#F26853">01</text><text x="83" y="28" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f3f6ff">RUST</text><text x="676" y="27" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing=".8" fill="#F26853">PREVIEW</text></g>
+<g transform="translate(32 345)"><rect width="696" height="42" rx="9" fill="#1a2431" stroke="#34465b"/><rect width="5" height="42" rx="2.5" fill="#FFB44B"/><text x="21" y="27" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFB44B">02</text><text x="83" y="28" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f3f6ff">CS2</text><text x="676" y="27" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing=".8" fill="#FFB44B">FOUNDATION</text></g>
+<g transform="translate(32 394)"><rect width="696" height="42" rx="9" fill="#1a2431" stroke="#34465b"/><rect width="5" height="42" rx="2.5" fill="#F16563"/><text x="21" y="27" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#F16563">03</text><text x="83" y="28" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f3f6ff">DOTA 2</text><text x="676" y="27" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing=".8" fill="#F16563">FOUNDATION</text></g>
+<g transform="translate(32 443)"><rect width="696" height="42" rx="9" fill="#1a2431" stroke="#34465b"/><rect width="5" height="42" rx="2.5" fill="#FFD34E"/><text x="21" y="27" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFD34E">04</text><text x="83" y="28" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f3f6ff">PUBG</text><text x="676" y="27" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing=".8" fill="#FFD34E">FOUNDATION</text></g>
+<g transform="translate(32 492)"><rect width="696" height="42" rx="9" fill="#1a2431" stroke="#34465b"/><rect width="5" height="42" rx="2.5" fill="#7DE28C"/><text x="21" y="27" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#7DE28C">05</text><text x="83" y="28" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#f3f6ff">GTA 5</text><text x="676" y="27" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing=".8" fill="#7DE28C">FOUNDATION</text></g>
+<text x="34" y="561" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#aebed1" letter-spacing=".8">WINDOWS x64 CI VERIFIED</text><text x="726" y="561" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#aebed1">NO PUBLIC EXE</text>
+</svg>
