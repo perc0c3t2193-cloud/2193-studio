@@ -11,7 +11,7 @@
 <text x="121" y="91" font-family="monospace" font-size="12" fill="#a5b3cc" letter-spacing="1.5">PUBLIC SHOWCASE · 2193 SERIES</text>
 <text x="37" y="171" font-family="Arial, Helvetica,sans-serif" font-size="70" font-weight="900" letter-spacing="-2" fill="#f3f6ff">2193 <tspan fill="url(#accent)">STUDIO</tspan></text>
 <text x="42" y="212" font-family="Arial, Helvetica,sans-serif" font-size="23" font-weight="700" fill="#b9c9df" letter-spacing="2">OPTIMIZER SERIES</text>
-<text x="42" y="248" font-family="Arial, Helvetica,sans-serif" font-size="15" fill="#aab9cf">Five products. One engineering standard.</text>
+<text x="42" y="248" font-family="Arial, Helvetica,sans-serif" font-size="15" fill="#aab9cf">Five projects. One engineering standard.</text>
 <path d="M43 269H555" stroke="#34465b"/>
 <g transform="translate(650 32)">
 <text x="20" y="14" font-family="monospace" font-size="12" fill="#91a2bc" letter-spacing="1.5">PROJECT INDEX / 01—05</text>
