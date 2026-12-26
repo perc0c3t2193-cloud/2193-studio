@@ -1,6 +1,7 @@
 <div align="center">
   <img src="media/studio-banner.svg" alt="2193 Studio — Optimizer Series. Rust Preview; CS2, Dota 2, PUBG и GTA 5 Foundation." width="100%">
-  <p><strong>Измеряем производительность. Настраиваем осознанно. Проверяем результат.</strong></p>
+  <p><strong>Играй. Измеряй. Настраивай осознанно.</strong></p>
+  <p><a href="https://studio-2193.nuttyzinnia128.chatgpt.site"><strong>Официальная витрина 2193 Studio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/perc0c3t2193-cloud/2193-studio/issues">Обратная связь</a></p>
   <p><sub>Independent Windows game-performance projects · Public showcase</sub></p>
   <p><a href="#портфолио">Портфолио</a> &nbsp;·&nbsp; <a href="#rust">Rust Preview</a> &nbsp;·&nbsp; <a href="#инженерный-подход">Принципы</a></p>
 </div>
@@ -30,8 +31,8 @@
 Локальный desktop-инструмент с системной телеметрией, каталогом игровых CFG-параметров и диагностикой кадров. Поддерживаемые изменения проектируются с подтверждением, журналом, проверкой результата и откатом.
 
 <div align="center">
-  <img src="media/rust-demo.png" alt="Rust Optimizer 0.5.0 — графический редактор в демонстрационном режиме" width="100%">
-  <sub>Интерфейс 0.5.0 · браузерный DEMO. 240 на слайдере — выбранный лимит, не измеренный FPS. Сравнение в реальной игре ещё не подтверждено.</sub>
+  <img src="media/rust-demo.png" alt="Rust Optimizer — демонстрационный интерфейс из версии в разработке" width="100%">
+  <sub>Демонстрационный интерфейс из версии в разработке · браузерный DEMO. 240 на слайдере — выбранный лимит, не измеренный FPS. Сравнение в реальной игре ещё не подтверждено.</sub>
 </div>
 
 **Статус:** Windows x64 сборка и открытие приложения подтверждены; контролируемое игровое сравнение A/B остаётся этапом разработки. Публичный EXE не опубликован.
