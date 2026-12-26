@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="media/studio-banner.svg" alt="2193 Studio — Optimizer Series. Rust Preview; CS2, Dota 2, PUBG и GTA 5 Foundation." width="100%">
+  <a href="media/studio-banner.png"><img src="media/studio-banner.png" alt="2193 Studio — Optimizer Series. Rust Preview; CS2, Dota 2, PUBG и GTA 5 Foundation." width="100%"></a>
   <p><strong>Играй. Измеряй. Настраивай осознанно.</strong></p>
   <p><a href="https://studio-2193.nuttyzinnia128.chatgpt.site"><strong>Официальная витрина 2193 Studio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/perc0c3t2193-cloud/2193-studio/issues">Обратная связь · GitHub Issues</a></p>
   <p><sub>Independent Windows game-performance projects · Public showcase</sub></p>
@@ -13,9 +13,9 @@
 
 **Play. Measure. Tune with confidence.**
 
-2193 Studio develops independent Windows tools for game diagnostics and reversible settings. Rust Optimizer is the only project with a development preview (0.5.0); a public EXE is not available. The screenshot below shows a development interface, not a benchmark. No FPS improvement has been established by a reproducible in-game A/B test yet.
+2193 Studio develops independent Windows tools for game diagnostics and reversible settings. Rust Optimizer (0.5.0 Preview) has implemented supported reversible CFG changes, a journal, readback and rollback. Its internal Windows x64 build and desktop interface passed CI. The screenshot below is a browser DEMO of the development source, not a benchmark. No FPS improvement has been established by a reproducible in-game A/B test yet. No public EXE is available.
 
-CS2, Dota 2, PUBG and GTA 5 are Foundation projects: concepts, documentation and plans, not released applications. This repository is a public showcase; the working repositories and source code remain private.
+CS2, Dota 2, PUBG and GTA 5 remain Foundation projects, now with working internal desktop interfaces, read-only Steam discovery and imported frame-time analysis. Each passed Windows x64 CI and actual WebView2 smoke tests (on hosted test environments without the installed games). Real in-game optimization and owner-PC acceptance remain pending; no public binaries or releases are available. This repository is a public showcase; the working repositories and source code remain private.
 
 [Studio website](https://studio-2193.nuttyzinnia128.chatgpt.site) · [Feedback via GitHub Issues](https://github.com/perc0c3t2193-cloud/2193-studio/issues)
 
@@ -27,7 +27,7 @@ CS2, Dota 2, PUBG and GTA 5 are Foundation projects: concepts, documentation and
 
 ## Что доступно сейчас
 
-> **Rust — единственный демонстрируемый проект.** Сейчас доступна публичная витрина и демонстрация интерфейса. EXE для скачивания не опубликован.
+> **Rust — проект в стадии Preview.** Публично доступны витрина и демонстрация интерфейса. Рабочие сборки всех пяти проектов остаются внутренними; скачивание и продажа пока недоступны.
 
 <div align="center">
   <a href="#rust"><img src="media/01-rust.svg" alt="01 · Rust Optimizer · 0.5.0 Preview" width="70%"></a>
@@ -38,20 +38,22 @@ CS2, Dota 2, PUBG and GTA 5 are Foundation projects: concepts, documentation and
 **01 / 0.5.0 Preview · активная разработка**  
 <sub>Статус на 26 декабря 2026 г.</sub>
 
-Локальный desktop-инструмент с системной телеметрией, каталогом игровых CFG-параметров и диагностикой кадров. Поддерживаемые изменения проектируются с подтверждением, журналом, проверкой результата и откатом.
+Локальный desktop-инструмент с системной телеметрией, каталогом игровых CFG-параметров и диагностикой кадров. Поддерживаемые изменения CFG уже реализованы с нативным подтверждением, журналом, проверкой записанного значения и выборочным откатом. Benchmark PRO поддерживает последовательную проверку параметров; доказанный прирост FPS пока не установлен.
 
 <div align="center">
-  <img src="media/rust-demo.png" alt="Rust Optimizer — демонстрационный интерфейс из версии в разработке" width="100%">
+  <a href="media/rust-demo.png"><img src="media/rust-demo.png" alt="Rust Optimizer 0.5.0 — браузерный DEMO диагностики PRO с терракотовой темой" width="100%"></a>
 </div>
 
-> **Демонстрационный интерфейс из версии в разработке — не результат измерения.** Браузерный DEMO. 240 на слайдере — выбранный лимит, не измеренный FPS. Сравнение в реальной игре ещё не подтверждено.
+> **Демонстрационный интерфейс из версии в разработке — не результат измерения.** Браузерный DEMO актуальных исходников 0.5.0. Нажмите на изображение, чтобы открыть его целиком. Данные реальной игры отсутствуют; цели FPS не являются измерениями.
 
-**Статус:** Windows x64 сборка и открытие приложения подтверждены; контролируемое игровое сравнение A/B остаётся этапом разработки. Публичный EXE не опубликован.
+[Компактный кадр интерфейса (980×800)](media/rust-demo-compact.png) · [Полный кадр (1440×900)](media/rust-demo.png).
+
+**Статус:** внутренняя Windows x64 сборка и нативный WebView2 smoke прошли CI; 317 frontend-тестов и 291 Windows Rust-тест прошли (20 ignored). Реальная игровая приёмка актуальной сборки и воспроизводимый A/B остаются впереди. Публичной сборки для скачивания нет.
 
 ## Что планируется
 
-**Дорожная карта · Foundation · 4 проекта**  
-Нет доступных приложений, сборок или подтверждённых результатов производительности. Сроки релизов пока не объявлены.
+**Дорожная карта · Desktop Foundation · 4 проекта**  
+В каждом проекте уже реализованы внутренний интерфейс, обнаружение Steam-установок без записи и анализ импортированных интервалов кадров. Все четыре Windows x64 EXE собраны и проверены в GitHub Actions: по 13 тестов discovery и 4 нативных теста на проект, фактическое открытие окон WebView2 и штатное закрытие. Это приёмка внутреннего фундамента, а не реальные замеры в играх. Общедоступных сборок нет; сроки релизов не объявлены.
 
 <div align="center">
   <a href="#cs2"><img src="media/02-cs2.svg" alt="02 · CS2 Optimizer · Foundation" width="47%"></a>
@@ -63,25 +65,25 @@ CS2, Dota 2, PUBG and GTA 5 are Foundation projects: concepts, documentation and
 
 ## CS2
 
-**02 / Foundation · статус на 26 декабря 2026 г.**  
-Планируется диагностика frame time, задержек и стабильности тяжёлых сцен Source 2, с проверяемыми настройками и повторяемыми измерениями.
+**02 / Desktop Foundation · статус на 26 декабря 2026 г.**  
+**Внутренняя Windows x64 CI и WebView2: PASS.** Далее — диагностика frame time, задержек и стабильности тяжёлых сцен Source 2, с проверяемыми настройками и повторяемыми измерениями.
 
 ## Dota 2
 
-**03 / Foundation · статус на 26 декабря 2026 г.**  
-Планируется диагностика стабильности кадров в насыщенных сражениях и сопоставимые эксперименты в реплеях или разрешённых локальных сценах.
+**03 / Desktop Foundation · статус на 26 декабря 2026 г.**  
+**Внутренняя Windows x64 CI и WebView2: PASS.** Далее — диагностика стабильности кадров в насыщенных сражениях и сопоставимые эксперименты в реплеях или разрешённых локальных сценах.
 
 ## PUBG
 
-**04 / Foundation · статус на 26 декабря 2026 г.**  
-Планируется исследование просадок кадров, загрузки окружения, VRAM и frame pacing, отдельно от сетевой задержки.
+**04 / Desktop Foundation · статус на 26 декабря 2026 г.**  
+**Внутренняя Windows x64 CI и WebView2: PASS.** Далее — исследование просадок кадров, загрузки окружения, VRAM и frame pacing, отдельно от сетевой задержки.
 
 ## GTA 5
 
-**05 / Foundation · статус на 26 декабря 2026 г.**  
-Планируется диагностика графики и времени кадра в воспроизводимых офлайн-сценах с учётом различий Legacy и Enhanced.
+**05 / Desktop Foundation · статус на 26 декабря 2026 г.**  
+**Внутренняя Windows x64 CI и WebView2: PASS.** Далее — диагностика графики и времени кадра в воспроизводимых офлайн-сценах с учётом различий Legacy и Enhanced.
 
-> Foundation — документация, концепция и план. Это не готовые продукты.
+> Desktop Foundation — внутренний работающий фундамент приложения, но не готовый коммерческий продукт. Реальные игры на тестовых CI-хостах не установлены; игровая приёмка, безопасные индивидуальные изменения настроек и контролируемые замеры ещё впереди.
 
 ## Инженерный подход
 
