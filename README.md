@@ -2,7 +2,7 @@
   <a href="media/studio-banner.png"><img src="media/studio-banner.png" alt="2193 Studio — Optimizer Series. Rust Preview; CS2, Dota 2, PUBG и GTA 5 Foundation." width="100%"></a>
   <p><sub><a href="media/studio-banner-motion.svg">Motion preview · Анимированный баннер</a> &nbsp;·&nbsp; <a href="media/studio-banner.png">Static PNG</a></sub></p>
   <p><strong>Играй. Измеряй. Настраивай осознанно.</strong></p>
-  <p><a href="https://studio-2193.nuttyzinnia128.chatgpt.site"><strong>Официальная витрина 2193 Studio</strong></a> &nbsp;·&nbsp; <a href="https://github.com/perc0c3t2193-cloud/2193-studio/issues">Обратная связь · GitHub Issues</a></p>
+  <p><a href="https://2193.ru"><strong>Официальная витрина 2193 Studio</strong></a> &nbsp;·&nbsp; <a href="https://2193.ru/trust/"><strong>Безопасность и проверки · Trust Pack</strong></a> &nbsp;·&nbsp; <a href="https://github.com/perc0c3t2193-cloud/2193-studio/issues">Обратная связь · GitHub Issues</a></p>
   <p><sub>Independent Windows game-performance projects · Public showcase</sub></p>
   <p><a href="#english-summary">English</a> &nbsp;·&nbsp; <a href="#что-доступно-сейчас">Сейчас</a> &nbsp;·&nbsp; <a href="#что-планируется">Дорожная карта</a> &nbsp;·&nbsp; <a href="#инженерный-подход">Принципы</a></p>
   <p><sub>Статус обновлён 26 декабря 2026 · Status updated December 26, 2026</sub></p>
@@ -18,13 +18,17 @@
 
 CS2, Dota 2, PUBG and GTA 5 remain Foundation projects, now with working internal desktop interfaces, read-only Steam discovery and imported frame-time analysis. Each passed Windows x64 CI and actual WebView2 smoke tests (on hosted test environments without the installed games). Real in-game optimization and owner-PC acceptance remain pending; no public binaries or releases are available. This repository is a public showcase; the working repositories and source code remain private.
 
-[Studio website](https://studio-2193.nuttyzinnia128.chatgpt.site) · [Feedback via GitHub Issues](https://github.com/perc0c3t2193-cloud/2193-studio/issues)
+[Official website](https://2193.ru) · [Trust Pack](https://2193.ru/trust/) · [Feedback via GitHub Issues](https://github.com/perc0c3t2193-cloud/2193-studio/issues)
 
 ---
 
 ## Портфолио
 
 **2193 Studio** разрабатывает независимые Windows-инструменты для диагностики и обратимых игровых настроек. Общая методика измерений, собственная визуальная идентичность каждого проекта.
+
+## Прозрачность и безопасность
+
+[Trust Pack на официальном сайте](https://2193.ru/trust/) · [SAFETY](docs/SAFETY.md) · [FAQ](docs/FAQ.md) · [QA-STATUS](docs/QA-STATUS.md) · [Сторонние компоненты](docs/THIRD_PARTY_NOTICES.md). Материалы описывают пределы текущей Preview, а не утверждение о готовности коммерческого релиза.
 
 ## Что доступно сейчас
 
