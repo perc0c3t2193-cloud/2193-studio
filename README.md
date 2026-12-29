@@ -20,6 +20,10 @@ CS2, Dota 2, PUBG and GTA 5 remain Foundation projects, now with working interna
 
 [Official website](https://2193.ru) · [Trust Pack](https://2193.ru/trust/) · [General feedback](https://github.com/perc0c3t2193-cloud/2193-studio/issues)
 
+[Support](https://2193.ru/#contact) — General enquiries only. Do not send passwords, CFG files, logs, keys, payment details, personal data or vulnerability details. Separate secure channels for personal data and vulnerabilities are not yet open.
+
+[Поддержка](https://2193.ru/#contact) — Только общие вопросы. Не отправляйте пароли, CFG, логи, ключи, платёжные данные, персональные сведения или подробности уязвимостей. Отдельные защищённые каналы для ПД и уязвимостей ещё не открыты.
+
 **Public GitHub showcases:** [CS2](https://github.com/perc0c3t2193-cloud/cs2-optimizer-2193-showcase) · [Dota 2](https://github.com/perc0c3t2193-cloud/dota2-optimizer-2193-showcase) · [PUBG](https://github.com/perc0c3t2193-cloud/pubg-optimizer-2193-showcase) · [GTA 5](https://github.com/perc0c3t2193-cloud/gta5-optimizer-2193-showcase). Rust Preview is described here and on the [official product page](https://2193.ru/products/rust/); there is no public source repository.
 
 Do not submit private data, captures, access keys or vulnerability details in public Issues. A separate verified private security reporting channel has not yet been established.
